@@ -33,6 +33,7 @@ class CourseDataProcessor {
 
     /**
      * Parse the static catalog data (simulating web scraping)
+     * Updated with complete ACFI course catalog data
      */
     parseStaticCatalogData() {
         return {
@@ -97,21 +98,43 @@ class CourseDataProcessor {
                     prerequisites: "ACFI 801 (may be taken concurrently) with a minimum grade of B- and ACFI 802 (may be taken concurrently) with a minimum grade of B-.",
                     mutualExclusion: null
                 },
+
                 {
                     code: "ACFI 807",
                     title: "Equity Analysis and Firm Valuation",
                     credits: 3,
-                    description: "This course is intended to provide practical tools for analyzing and valuing a company's equity. Primarily an applications course, it covers several valuation models such as market multiples and free cash flow models, and focuses on the implementation of finance theories to valuation problems.",
-                    repeatRule: null,
+                    description: "This course is intended to provide practical tools for analyzing and valuing a company's equity. Primarily an applications course, it covers several valuation models such as market multiples and free cash flow models, and focuses on the implementation of finance theories to valuation problems. This course is not recommended if you have already taken the undergraduate FIN 707 at UNH.",
+                    repeatRule: "May be repeated for a maximum of 6 credits.",
+                    gradeMode: "Letter Grading",
+                    prerequisites: "ACFI 801 with a minimum grade of B- and ACFI 802 with a minimum grade of B- and ACFI 872 with a minimum grade of B-.",
+                    mutualExclusion: null,
+                    equivalent: "ADMN 838"
+                },
+                {
+                    code: "ACFI 810",
+                    title: "Big Data in Finance",
+                    credits: 3,
+                    description: "This course serves as an introduction to many aspects of big data utilization, specifically as it applies to finance. Topics typically include high frequency trading, stock market anomalies, data management, fintech innovations, and safety and ethics when working with big data. Programming languages common to finance, such as Stata, SAS, and Python, are learned and used to analyze and manipulate data.",
+                    repeatRule: "May be repeated for a maximum of 6 credits.",
+                    gradeMode: "Letter Grading",
+                    prerequisites: "ACFI 801 with a minimum grade of B- and ACFI 802 with a minimum grade of B-.",
+                    mutualExclusion: null
+                },
+                {
+                    code: "ACFI 811",
+                    title: "Investment Banking",
+                    credits: 3,
+                    description: "This course provides an introduction to investment banking, focusing on the strategic considerations and financial analysis that are utilized when performing research related to investment banking activities. Specific topics typically include valuation, deal structuring, initial public offerings (IPOs), mergers and acquisitions (M&A), and leveraged buyouts (LBOs).",
+                    repeatRule: "May be repeated for a maximum of 6 credits.",
                     gradeMode: "Letter Grading",
                     prerequisites: null,
                     mutualExclusion: null
                 },
                 {
                     code: "ACFI 820",
-                    title: "Tax Planning & Research",
+                    title: "Corporate Taxation",
                     credits: 3,
-                    description: "This course covers the history and development of taxation, the role taxes play in financial and managerial decisions, and how taxes motivate people and institutions. The major tax issues inherent in business and financial transactions and their consequences are also explored.",
+                    description: "Provides coverage of advanced topics from a strategic viewpoint and an understanding of the history and development of taxation, the role taxes play in financial and managerial decisions, and how taxes motivate people and institutions. The major tax issues inherent in business and financial transactions and their consequences are also explored.",
                     repeatRule: null,
                     gradeMode: "Letter Grading",
                     prerequisites: null,

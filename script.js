@@ -60,16 +60,36 @@ const acfiCourses = {
     "ACFI 807": {
         title: "Equity Analysis and Firm Valuation",
         credits: 3,
-        description: "This course is intended to provide practical tools for analyzing and valuing a company's equity. Primarily an applications course, it covers several valuation models such as market multiples and free cash flow models, and focuses on the implementation of finance theories to valuation problems.",
+        description: "This course is intended to provide practical tools for analyzing and valuing a company's equity. Primarily an applications course, it covers several valuation models such as market multiples and free cash flow models, and focuses on the implementation of finance theories to valuation problems. This course is not recommended if you have already taken the undergraduate FIN 707 at UNH.",
+        prerequisites: "ACFI 801 with a minimum grade of B- and ACFI 802 with a minimum grade of B- and ACFI 872 with a minimum grade of B-.",
+        repeatRule: "May be repeated for a maximum of 6 credits.",
+        equivalent: "ADMN 838",
         gradeMode: "Letter Grading",
         topics: ["equity analysis", "firm valuation", "valuation models", "market multiples", "free cash flow models"]
     },
-    "ACFI 820": {
-        title: "Tax Planning & Research",
+    "ACFI 810": {
+        title: "Big Data in Finance",
         credits: 3,
-        description: "This course covers the history and development of taxation, the role taxes play in financial and managerial decisions, and how taxes motivate people and institutions. The major tax issues inherent in business and financial transactions and their consequences are also explored.",
+        description: "This course serves as an introduction to many aspects of big data utilization, specifically as it applies to finance. Topics typically include high frequency trading, stock market anomalies, data management, fintech innovations, and safety and ethics when working with big data. Programming languages common to finance, such as Stata, SAS, and Python, are learned and used to analyze and manipulate data.",
+        prerequisites: "ACFI 801 with a minimum grade of B- and ACFI 802 with a minimum grade of B-.",
+        repeatRule: "May be repeated for a maximum of 6 credits.",
         gradeMode: "Letter Grading",
-        topics: ["tax planning", "tax research", "taxation history", "business taxation", "financial decisions"]
+        topics: ["big data", "high frequency trading", "fintech", "Python", "SAS", "Stata", "data management", "ethics"]
+    },
+    "ACFI 811": {
+        title: "Investment Banking",
+        credits: 3,
+        description: "This course provides an introduction to investment banking, focusing on the strategic considerations and financial analysis that are utilized when performing research related to investment banking activities. Specific topics typically include valuation, deal structuring, initial public offerings (IPOs), mergers and acquisitions (M&A), and leveraged buyouts (LBOs).",
+        repeatRule: "May be repeated for a maximum of 6 credits.",
+        gradeMode: "Letter Grading",
+        topics: ["investment banking", "valuation", "deal structuring", "IPO", "mergers", "acquisitions", "LBO", "leveraged buyouts"]
+    },
+    "ACFI 820": {
+        title: "Corporate Taxation",
+        credits: 3,
+        description: "Provides coverage of advanced topics from a strategic viewpoint and an understanding of the history and development of taxation, the role taxes play in financial and managerial decisions, and how taxes motivate people and institutions. The major tax issues inherent in business and financial transactions and their consequences are also explored.",
+        gradeMode: "Letter Grading",
+        topics: ["corporate taxation", "tax strategy", "taxation history", "business taxation", "financial decisions"]
     },
     "ACFI 825": {
         title: "Ethics and Non-Profit Accounting",
